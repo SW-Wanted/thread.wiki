@@ -71,6 +71,7 @@ Receberemos um alerta: `"WARNING: ThreadSanitizer: data race"`.
 
 Então, existe uma forma de impedir que uma thread leia um valor enquanto outra o modifica? Sim, graças aos **mutexes**!
 
+# Mutex
 ## O que é um Mutex?
 Um **mutex** (abreviação de **mut**ual **ex**clusion, exclusão mútua) é um **primitivo de sincronização**. Basicamente, é um trava que nos permite controlar o acesso a dados e impedir que recursos compartilhados sejam usados ao mesmo tempo.
 
