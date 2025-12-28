@@ -1,5 +1,5 @@
 # Thread
-## ### ## O que é uma Thread?
+## O que é uma Thread?
 Uma **thread de execução** é uma sequência lógica de instruções dentro de um processo, gerenciada automaticamente pelo kernel do sistema operacional. Um programa sequencial comum possui apenas uma thread, mas sistemas operacionais modernos permitem criar várias threads no mesmo programa, que podem ser executadas em **paralelo**.
 
 Cada thread de um processo possui seu **próprio contexto**: seu próprio ID, sua própria pilha (stack), seu próprio ponteiro de instruções e seus próprios registradores do processador. No entanto, como todas as threads pertencem ao mesmo processo, elas **compartilham o mesmo espaço de endereçamento virtual**: o mesmo código, o mesmo heap, as mesmas bibliotecas compartilhadas e os mesmos descritores de arquivos abertos.
